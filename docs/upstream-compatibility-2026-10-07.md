@@ -178,7 +178,8 @@ same API or converges on upstream's CLI.
 
 ## 4. Release-gate status (from `docs/compatibility.md`)
 
-- `paperclip-cli` is **not published**: `npm view @satriachandaryw/paperclip-cli` → 404.
+- `paperclip-cli` was not published when this report was written. It was first published later the
+  same day, as `0.1.0`: check with `npm view @satriachandrayw/paperclip-cli versions`.
 - No live canary result is recorded for any server version, including `v2026.1005.0`.
 - Unit tests pass locally (4 files / 18 tests, `pnpm test`) but they exercise a fake server only.
 - paperclip-cli has no server-version detection (`src/index.ts` sets `.version("0.1.0")` and

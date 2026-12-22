@@ -1,5 +1,7 @@
 # Harness Findings Remediation Plan
 
+**Status:** unknown (checked 2026-12-23). The checkboxes and execution order in this file mark tasks 1, 4, 5 and 6 as done, apart from their verify and commit steps. Tasks 2, 3 and 7 are not marked, and nothing in this repository shows whether they were finished or dropped, because the work is on a Paperclip instance and not in this code.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Fix all 5 findings from the harness report for company `<company-id>`.
