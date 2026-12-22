@@ -26,7 +26,7 @@ Those responsibilities remain with Paperclip server/runtime tooling or the agent
 
 ## Installation
 
-The planned npm package is scoped to avoid colliding with the upstream `paperclipai` package:
+The package is published on npm. Its name is scoped to avoid colliding with the upstream `paperclipai` package:
 
 ```sh
 npm install --global @satriachandrayw/paperclip-cli
@@ -48,7 +48,7 @@ pnpm build
 node dist/index.js --help
 ```
 
-The package name and installation command may change before the first public release. The command examples below define the intended remote-operator interface.
+The first public release was `0.1.0` on 2026-10-07. See [`CHANGELOG.md`](CHANGELOG.md) for what each release changed.
 
 ## Quick start
 
